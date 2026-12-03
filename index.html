@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>스코어캐디 — 스크린골프 점수, 어디서 잃었는지 알려드려요</title>
-<meta name="description" content="골프존·카카오VX 스코어카드 사진 한 장이면 무너진 홀과 미스 패턴, 클럽별 거리와 편차, 다음 연습 드릴 3가지를 정리해 드려요. 지금은 출시 전 사전 신청만 받고 있어요.">
-<meta property="og:title" content="스코어캐디 — 스크린골프 점수, 어디서 잃었는지 알려드려요">
-<meta property="og:description" content="스코어카드 사진 한 장으로 무너진 홀·미스 패턴·클럽별 거리·연습 드릴까지. 출시 전 사전 신청을 받고 있어요.">
+<title>스코어캐디 — 스크린골프 스코어카드 홀별 분석</title>
+<meta name="description" content="골프존·카카오VX 스코어카드 사진 한 장으로 홀별 타수, 미스 패턴, 클럽별 거리와 편차, 연습 드릴 3가지를 정리한 리포트. 출시 전 사전 신청 접수 중.">
+<meta property="og:title" content="스코어캐디 — 스크린골프 스코어카드 홀별 분석">
+<meta property="og:description" content="스코어카드 사진 한 장으로 홀별 타수·미스 패턴·클럽별 거리·연습 드릴까지. 출시 전 사전 신청 접수 중.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://scorecaddy.github.io/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
 </head>
 <body>
 
-<a class="skip" href="#apply">사전 신청으로 바로 가기</a>
+<a class="skip" href="#top">본문 바로가기</a>
 
 <header class="hdr" id="hdr">
   <div class="wrap hdr__in">
@@ -32,10 +32,10 @@
       <span class="brand__name">스코어캐디</span>
     </a>
     <nav class="nav" aria-label="주요 메뉴">
-      <a href="#why">왜 필요한가요</a>
-      <a href="#how">분석 방식</a>
-      <a href="#report">리포트 예시</a>
-      <a href="#faq">자주 묻는 질문</a>
+      <a href="#why">현황</a>
+      <a href="#how">진행 방식</a>
+      <a href="#report">리포트</a>
+      <a href="#faq">FAQ</a>
     </nav>
     <a class="btn btn--primary btn--sm hdr__cta" href="#apply">사전 신청</a>
   </div>
@@ -47,18 +47,18 @@
   <section class="hero">
     <div class="wrap hero__in">
       <div class="hero__copy">
-        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>스크린골프 스코어 분석 · 출시 준비 중</p>
-        <h1>스크린골프 점수,<br><span class="hl">어디서 잃었는지</span> <span class="brk">알려드려요</span></h1>
-        <p class="lead">골프존·카카오VX 스코어카드 사진 한 장이면 충분해요. 무너진 홀과 미스 패턴, 클럽별 거리와 편차, 다음 연습 드릴 3가지를 한 장으로 정리해 드려요.</p>
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>스크린골프 스코어 분석 · 출시 전</p>
+        <h1>스코어카드 한 장,<br><span class="hl">홀별 분석 리포트</span></h1>
+        <p class="lead">골프존·카카오VX 스코어카드 캡처 한 장으로 홀별 타수, 미스 패턴, 클럽별 거리와 편차, 연습 드릴 3가지를 정리합니다.</p>
         <div class="hero__cta">
-          <a class="btn btn--primary" href="#apply">사전 신청하기</a>
-          <a class="btn btn--ghost" href="#report">리포트 예시 보기</a>
+          <a class="btn btn--primary" href="#apply">사전 신청</a>
+          <a class="btn btn--ghost" href="#report">리포트 예시</a>
         </div>
-        <p class="hero__meta">지금은 신청만 받아요 · 결제 없음 · 5문항 30초</p>
+        <p class="hero__meta">출시 전 · 결제 없음 · 5문항</p>
       </div>
 
       <div class="hero__visual">
-        <div class="report" role="img" aria-label="리포트 예시 화면. 샘플 데이터입니다. 총 84타, 무너진 홀 7번 +4, 12번 +3, 15번 +3, 미스 패턴 티샷 왼쪽 38퍼센트, 다음 연습 드릴 3가지.">
+        <div class="report" role="img" aria-label="리포트 예시 화면. 샘플 데이터입니다. 총 84타, 무너진 홀 7번 +4, 12번 +3, 15번 +3, 미스 패턴 티샷 왼쪽 38퍼센트, 연습 드릴 3가지.">
           <div class="report__head">
             <div>
               <p class="report__kicker">12월 2일 · 스크린 18홀</p>
@@ -84,7 +84,7 @@
           </div>
 
           <div class="report__block">
-            <p class="report__label">다음 연습 드릴</p>
+            <p class="report__label">연습 드릴</p>
             <ol class="drill">
               <li><span>1</span>7번 아이언 100m 원터치 20분</li>
               <li><span>2</span>드라이버 왼쪽 방지 10분</li>
@@ -92,7 +92,7 @@
             </ol>
           </div>
 
-          <p class="report__foot">샘플 데이터로 만든 예시예요</p>
+          <p class="report__foot">샘플 데이터 기준 예시</p>
         </div>
       </div>
     </div>
@@ -101,23 +101,23 @@
   <!-- WHY -->
   <section class="sec sec--soft" id="why">
     <div class="wrap">
-      <p class="kicker">왜 필요할까요</p>
-      <h2 class="h2">점수는 나오는데,<br>왜 그런지는 안 알려줘요</h2>
+      <p class="kicker">현황</p>
+      <h2 class="h2">스코어카드에 남는 건 타수뿐</h2>
       <div class="grid3">
         <article class="card">
           <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="3.5" width="16" height="17" rx="3.5" stroke="currentColor" stroke-width="1.7"/><path d="M8 8h8M8 12h5M8 16h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div>
-          <h3>홀마다 몇 타인지만 보여요</h3>
-          <p>어느 홀에서 무너졌는지, 왜 무너졌는지는 앱에 없어요. 점수만 남아요.</p>
+          <h3>홀별 타수만 표시</h3>
+          <p>어느 홀에서 몇 타를 쳤는지는 남지만, 왜 무너졌는지는 남지 않습니다.</p>
         </article>
         <article class="card">
           <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 20.5c4.7 0 8.5-3.8 8.5-8.5S16.7 3.5 12 3.5 3.5 7.3 3.5 12s3.8 8.5 8.5 8.5Z" stroke="currentColor" stroke-width="1.7"/><path d="M12 8v4.5l3 1.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div>
-          <h3>연습장에 가면 뭘 쳐야 할지 몰라요</h3>
-          <p>지난 라운드에서 뭐가 약했는지 정리해 두지 않으면, 늘 같은 100구를 쳐요.</p>
+          <h3>연습 항목은 매번 같음</h3>
+          <p>지난 라운드에서 약했던 구간을 정리해 두지 않으면, 연습은 늘 같은 100구로 끝납니다.</p>
         </article>
         <article class="card">
           <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 19V9m7 10V5m7 14v-7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></div>
-          <h3>지난달 기록은 다시 안 봐요</h3>
-          <p>앱에 쌓인 스코어카드가 다음 라운드에 쓰이지 않아요. 그냥 지나가요.</p>
+          <h3>지난 기록은 다시 보지 않음</h3>
+          <p>앱에 쌓인 스코어카드는 다음 라운드에 쓰이지 않습니다.</p>
         </article>
       </div>
     </div>
@@ -126,23 +126,23 @@
   <!-- HOW -->
   <section class="sec" id="how">
     <div class="wrap">
-      <p class="kicker">이렇게 만들어 드려요</p>
-      <h2 class="h2">사진 한 장에서 시작해요</h2>
+      <p class="kicker">진행 방식</p>
+      <h2 class="h2">사진 한 장에서 리포트까지</h2>
       <ol class="steps">
         <li class="step">
           <span class="step__num">1</span>
-          <h3>스코어카드 사진을 올려요</h3>
-          <p>골프존·카카오VX 앱의 스코어카드, 나스모 화면을 그대로 캡처해서 올리면 돼요.</p>
+          <h3>스코어카드 캡처</h3>
+          <p>입력은 골프존·카카오VX 앱 스코어카드, 나스모 화면 캡처입니다.</p>
         </li>
         <li class="step">
           <span class="step__num">2</span>
-          <h3>1분 안에 정리해요</h3>
-          <p>홀별 타수와 클럽, 미스 방향을 읽어 표로 정리해요. 사진에서 읽히지 않는 값은 비워 두고 나머지로 정리해요.</p>
+          <h3>홀별 데이터 정리</h3>
+          <p>홀별 타수와 사용 클럽, 미스 방향을 읽어 표로 정리합니다. 읽히지 않는 값은 비웁니다.</p>
         </li>
         <li class="step">
           <span class="step__num">3</span>
-          <h3>리포트로 받아요</h3>
-          <p>무너진 홀과 미스 패턴, 클럽별 거리와 편차, 다음 연습 드릴 3가지를 한 장으로 보내드려요.</p>
+          <h3>리포트 1장</h3>
+          <p>홀별 타수, 미스 패턴, 클럽별 거리와 편차, 연습 드릴 3가지를 한 장으로 정리합니다.</p>
         </li>
       </ol>
     </div>
@@ -151,20 +151,20 @@
   <!-- REPORT SAMPLE -->
   <section class="sec sec--soft" id="report">
     <div class="wrap">
-      <p class="kicker">리포트 예시</p>
-      <h2 class="h2">이런 걸 알려드려요</h2>
-      <p class="sec__note">아래 숫자는 설명을 위해 만든 샘플이에요. 실제 리포트는 올린 기록에 맞춰 달라져요.</p>
+      <p class="kicker">리포트</p>
+      <h2 class="h2">리포트 구성</h2>
+      <p class="sec__note">아래 숫자는 샘플입니다. 실제 리포트는 입력한 기록에 따라 달라집니다.</p>
 
       <div class="grid3 grid3--report">
         <article class="card card--report">
           <p class="card__tag">01</p>
-          <h3>오늘 무너진 홀과 미스 패턴</h3>
+          <h3>무너진 홀과 미스 패턴</h3>
           <div class="mini">
             <div class="mini__row"><span>7번 홀</span><b class="neg">+4</b></div>
             <div class="mini__row"><span>12번 홀</span><b class="neg">+3</b></div>
             <div class="mini__row"><span>15번 홀</span><b class="neg">+3</b></div>
           </div>
-          <p>몇 타를 잃었는지, 티샷·어프로치·퍼트 중 어디서 무너졌는지 짚어 드려요.</p>
+          <p>잃은 타수와 구간(티샷·어프로치·퍼트)을 함께 표시합니다.</p>
         </article>
 
         <article class="card card--report">
@@ -175,18 +175,18 @@
             <div class="mini__row"><span>7번 아이언</span><b>128m <i>±9</i></b></div>
             <div class="mini__row"><span>피칭웨지</span><b>96m <i>±6</i></b></div>
           </div>
-          <p>평균 비거리와 흔들림을 같이 보여드려요. 거리는 나오는데 자꾸 짧아지는 클럽이 보여요.</p>
+          <p>평균 비거리와 편차를 같이 표시합니다. 거리가 짧게 나오는 클럽이 드러납니다.</p>
         </article>
 
         <article class="card card--report">
           <p class="card__tag">03</p>
-          <h3>다음 연습 드릴 3가지</h3>
+          <h3>연습 드릴 3가지</h3>
           <div class="mini mini--check">
             <div class="mini__row"><span class="tick" aria-hidden="true"></span>7번 아이언 100m 20분</div>
             <div class="mini__row"><span class="tick" aria-hidden="true"></span>드라이버 왼쪽 방지 10분</div>
             <div class="mini__row"><span class="tick" aria-hidden="true"></span>3m 퍼트 30개</div>
           </div>
-          <p>무너지는 패턴에 맞춰 연습장에서 바로 할 수 있는 드릴과 목표 횟수를 정해 드려요.</p>
+          <p>미스 패턴에 맞춘 드릴과 목표 횟수를 정합니다.</p>
         </article>
       </div>
     </div>
@@ -195,28 +195,28 @@
   <!-- HONEST -->
   <section class="sec" id="honest">
     <div class="wrap">
-      <p class="kicker">솔직하게 말씀드려요</p>
-      <h2 class="h2">아직 출시 전이에요</h2>
+      <p class="kicker">출시 전 안내</p>
+      <h2 class="h2">아직 출시 전입니다</h2>
       <ul class="honest">
         <li>
           <span class="honest__no" aria-hidden="true">1</span>
-          <div><b>지금은 쓸 의향만 여쭤보는 단계예요.</b> 출시 날짜는 아직 약속드리기 어려워요.</div>
+          <div><b>지금은 수요 확인 단계입니다.</b> 출시 일정은 정해지지 않았습니다.</div>
         </li>
         <li>
           <span class="honest__no" aria-hidden="true">2</span>
-          <div><b>신청해도 결제는 되지 않아요.</b> 출시되면 먼저 알려드려요. 그 전에는 돈이 나가지 않아요.</div>
+          <div><b>신청은 무료이며 결제가 없습니다.</b> 출시되면 별도로 안내합니다.</div>
         </li>
         <li>
           <span class="honest__no" aria-hidden="true">3</span>
-          <div><b>기록이 자동으로 연동되지는 않아요.</b> 골프존·카카오VX가 기록을 열어주지 않아서, 지금 계획은 사진 입력이에요.</div>
+          <div><b>기록 자동 연동은 지원하지 않습니다.</b> 골프존·카카오VX가 기록을 제공하지 않아, 계획은 사진 입력입니다.</div>
         </li>
         <li>
           <span class="honest__no" aria-hidden="true">4</span>
-          <div><b>골프존·카카오VX와 관계없는 별도 서비스예요.</b> 두 회사와 제휴하거나 승인을 받은 게 아니고, 상표는 각 회사 것이에요.</div>
+          <div><b>골프존·카카오VX와 관계없는 별도 서비스입니다.</b> 제휴나 승인을 받지 않았고, 상표는 각 회사 소유입니다.</div>
         </li>
         <li>
           <span class="honest__no" aria-hidden="true">5</span>
-          <div><b>본인 기록만 다뤄요.</b> 올린 사진은 리포트를 만드는 데만 쓰고, 결과를 보내드린 뒤 지우는 방식으로 준비하고 있어요.</div>
+          <div><b>본인 기록만 다룹니다.</b> 올린 사진은 리포트 작성에만 쓰고, 발송 후 삭제합니다.</div>
         </li>
       </ul>
     </div>
@@ -227,18 +227,18 @@
     <div class="wrap apply">
       <div class="apply__head">
         <p class="kicker">사전 신청</p>
-        <h2 class="h2">먼저 써볼 분께<br>자리를 남겨둘게요</h2>
-        <p class="sec__note">5문항이면 끝나요. 출시되면 가장 먼저 알려드리고, 가격도 신청하신 분들 의견을 보고 정할게요.</p>
+        <h2 class="h2">5문항, 30초</h2>
+        <p class="sec__note">신청은 무료이고 결제가 없습니다. 출시 가격은 신청 결과를 보고 정합니다.</p>
         <ul class="apply__points">
-          <li><span class="tick" aria-hidden="true"></span>신청은 무료예요. 결제는 없어요.</li>
-          <li><span class="tick" aria-hidden="true"></span>이메일은 출시 안내 한 번에만 써요.</li>
-          <li><span class="tick" aria-hidden="true"></span>원하시면 언제든 지워 드려요.</li>
+          <li><span class="tick" aria-hidden="true"></span>신청 무료 · 결제 없음</li>
+          <li><span class="tick" aria-hidden="true"></span>이메일은 출시 안내 1회에만 사용</li>
+          <li><span class="tick" aria-hidden="true"></span>요청 시 즉시 삭제</li>
         </ul>
       </div>
 
       <form class="form" id="signup" novalidate>
         <fieldset class="q">
-          <legend>주로 어디서 치세요? <span class="req">필수</span></legend>
+          <legend>주로 치는 곳 <span class="req">필수</span></legend>
           <div class="choices" data-name="brand">
             <label class="choice"><input type="radio" name="brand" value="골프존"><span>골프존</span></label>
             <label class="choice"><input type="radio" name="brand" value="카카오VX"><span>카카오VX</span></label>
@@ -247,62 +247,60 @@
         </fieldset>
 
         <fieldset class="q">
-          <legend>평균 타수는요? <span class="req">필수</span></legend>
+          <legend>평균 타수 <span class="req">필수</span></legend>
           <div class="choices" data-name="score">
             <label class="choice"><input type="radio" name="score" value="79타 이하"><span>79타 이하</span></label>
             <label class="choice"><input type="radio" name="score" value="80~89타"><span>80~89타</span></label>
             <label class="choice"><input type="radio" name="score" value="90~99타"><span>90~99타</span></label>
             <label class="choice"><input type="radio" name="score" value="100타 이상"><span>100타 이상</span></label>
-            <label class="choice"><input type="radio" name="score" value="아직 잘 모르겠어요"><span>아직 잘 모르겠어요</span></label>
+            <label class="choice"><input type="radio" name="score" value="아직 잘 모르겠어요"><span>잘 모르겠음</span></label>
           </div>
         </fieldset>
 
         <fieldset class="q">
-          <legend>가장 궁금한 분석은요? <span class="hint">여러 개 골라도 돼요</span></legend>
+          <legend>궁금한 분석 <span class="hint">복수 선택</span></legend>
           <div class="choices" data-name="curious">
             <label class="choice"><input type="checkbox" name="curious" value="무너진 홀·미스 패턴"><span>무너진 홀·미스 패턴</span></label>
             <label class="choice"><input type="checkbox" name="curious" value="클럽별 거리·편차"><span>클럽별 거리·편차</span></label>
-            <label class="choice"><input type="checkbox" name="curious" value="다음 연습 드릴"><span>다음 연습 드릴</span></label>
+            <label class="choice"><input type="checkbox" name="curious" value="다음 연습 드릴"><span>연습 드릴</span></label>
             <label class="choice"><input type="checkbox" name="curious" value="비거리·방향 일관성"><span>비거리·방향 일관성</span></label>
-            <label class="choice"><input type="checkbox" name="curious" value="아직 잘 모르겠어요"><span>아직 잘 모르겠어요</span></label>
+            <label class="choice"><input type="checkbox" name="curious" value="아직 잘 모르겠어요"><span>잘 모르겠음</span></label>
           </div>
         </fieldset>
 
         <fieldset class="q">
-          <legend>출시되면 얼마면 쓸 것 같나요? <span class="req">필수</span> <span class="hint">가격을 정하는 데만 써요</span></legend>
+          <legend>희망 가격 <span class="req">필수</span> <span class="hint">가격 책정 참고</span></legend>
           <div class="choices" data-name="price">
-            <label class="choice"><input type="radio" name="price" value="무료면 써볼게요"><span>무료면 써볼게요</span></label>
+            <label class="choice"><input type="radio" name="price" value="무료면 써볼게요"><span>무료</span></label>
             <label class="choice"><input type="radio" name="price" value="월 4,900원"><span>월 4,900원</span></label>
             <label class="choice"><input type="radio" name="price" value="월 9,900원"><span>월 9,900원</span></label>
-            <label class="choice"><input type="radio" name="price" value="건당 결제 (1회 3,000~5,000원)"><span>건당 결제 3,000~5,000원</span></label>
+            <label class="choice"><input type="radio" name="price" value="건당 결제 (1회 3,000~5,000원)"><span>건당 3,000~5,000원</span></label>
           </div>
         </fieldset>
 
         <fieldset class="q">
-          <legend>출시 알림 받을 이메일 <span class="req">필수</span></legend>
-          <input class="input" type="email" id="email" name="email" inputmode="email" autocomplete="email" placeholder="example@gmail.com" aria-describedby="emailHelp">
-          <p class="help" id="emailHelp">출시 소식 한 번 보내는 데만 써요. 그 뒤에는 지우고, 원하시면 언제든 지워 드려요.</p>
+          <legend>출시 알림 이메일 <span class="req">필수</span></legend>
+          <input class="input" type="email" id="email" name="email" inputmode="email" autocomplete="email" placeholder="example@gmail.com">
         </fieldset>
 
         <label class="agree">
           <input type="checkbox" id="agree">
-          <span>출시 안내 메일을 받는 데 동의해요. <a href="privacy.html" target="_blank" rel="noopener">개인정보 처리방침</a></span>
+          <span>출시 안내 메일 수신 동의 · <a href="privacy.html" target="_blank" rel="noopener">개인정보 처리방침</a></span>
         </label>
 
         <p class="form__error" id="formError" role="alert" hidden></p>
 
-        <button class="btn btn--primary btn--block" type="submit" id="submitBtn">신청하기</button>
-        <p class="form__note">신청만으로는 결제가 되지 않아요. 이 페이지는 출시 전 수요를 확인하기 위한 안내 페이지예요.</p>
+        <button class="btn btn--primary btn--block" type="submit" id="submitBtn">사전 신청</button>
       </form>
 
       <div class="done" id="done" hidden>
         <div class="done__ico" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </div>
-        <h3 id="doneTitle">신청이 끝났어요</h3>
-        <p>출시되면 <b id="doneEmail">입력하신 이메일</b>로 가장 먼저 알려드릴게요.<br><span id="doneSub">신청만으로는 결제가 되지 않아요.</span></p>
+        <h3 id="doneTitle">접수 완료</h3>
+        <p>출시되면 <b id="doneEmail">입력한 이메일</b> 주소로 안내합니다.<br><span id="doneSub">결제는 없습니다.</span></p>
         <p class="done__note" id="doneNote" hidden></p>
-        <button class="btn btn--ghost btn--sm" type="button" id="againBtn">내용 고치기</button>
+        <button class="btn btn--ghost btn--sm" type="button" id="againBtn">내용 수정</button>
       </div>
     </div>
   </section>
@@ -310,32 +308,32 @@
   <!-- FAQ -->
   <section class="sec" id="faq">
     <div class="wrap wrap--narrow">
-      <p class="kicker">자주 묻는 질문</p>
-      <h2 class="h2">궁금한 점 먼저 정리했어요</h2>
+      <p class="kicker">FAQ</p>
+      <h2 class="h2">자주 묻는 질문</h2>
       <div class="faq">
         <details>
-          <summary>언제 나오나요?</summary>
-          <div class="faq__body">아직 날짜를 약속드리기 어려워요. 신청해 주신 분들께 순서대로 먼저 알려드리고, 준비되는 대로 이 페이지에 올릴게요.</div>
+          <summary>출시 일정</summary>
+          <div class="faq__body">미정입니다. 신청 순서대로 출시 소식을 보내고, 일정이 정해지면 이 페이지에 올립니다.</div>
         </details>
         <details>
-          <summary>스크린샷만으로도 분석이 되나요?</summary>
-          <div class="faq__body">네, 지금 계획은 사진 입력이에요. 골프존·카카오VX 앱에서 스코어카드 화면을 캡처해서 올리면 돼요. 사진에서 읽히지 않는 값은 비워 두고, 읽히는 것만으로 정리해 드려요.</div>
+          <summary>입력 방식</summary>
+          <div class="faq__body">사진 입력만 지원합니다. 골프존·카카오VX 앱의 스코어카드 화면을 캡처해 올리면 됩니다. 읽히지 않는 값은 비우고, 읽히는 값만으로 리포트를 만듭니다.</div>
         </details>
         <details>
-          <summary>어떤 기록을 올릴 수 있나요?</summary>
-          <div class="faq__body">18홀 스코어카드, 나스모 화면, 연습장 기록까지 괜찮아요. 여러 장을 올리면 지난 라운드와 비교한 흐름도 같이 보여드릴 예정이에요.</div>
+          <summary>지원 기록</summary>
+          <div class="faq__body">18홀 스코어카드, 나스모 화면, 연습장 기록을 지원합니다. 여러 장을 올리면 이전 라운드와 비교한 흐름도 함께 표시합니다.</div>
         </details>
         <details>
-          <summary>무료인가요?</summary>
-          <div class="faq__body">출시 전 신청은 무료고 결제도 없어요. 출시 가격은 신청하실 때 골라 주신 의견을 모아서 정할게요. 정해지면 신청하신 분들께 먼저 알려드려요.</div>
+          <summary>가격</summary>
+          <div class="faq__body">신청 시 고른 가격대를 모아 정합니다. 신청과 출시 전 안내는 무료이며 결제가 없습니다.</div>
         </details>
         <details>
-          <summary>제 기록은 어디에 쓰나요?</summary>
-          <div class="faq__body">리포트를 만드는 데만 써요. 다른 사람 기록은 받지 않고, 남겨 주신 이메일은 출시 안내에만 써요. 원하시면 언제든 지워 드려요.</div>
+          <summary>개인정보</summary>
+          <div class="faq__body">리포트 작성에만 사용합니다. 다른 사람 기록은 받지 않고, 이메일은 출시 안내에만 쓰고 요청 시 삭제합니다.</div>
         </details>
         <details>
-          <summary>골프존·카카오VX와 같은 서비스인가요?</summary>
-          <div class="faq__body">아니에요. 두 회사와 관계없이 따로 만들고 있는 서비스예요. 제휴나 승인을 받은 게 아니고, 상표는 각 회사 것이에요.</div>
+          <summary>골프존·카카오VX 관계</summary>
+          <div class="faq__body">두 회사와 관계없는 별도 서비스입니다. 제휴나 승인을 받지 않았고, 상표는 각 회사 소유입니다.</div>
         </details>
       </div>
     </div>
@@ -355,13 +353,13 @@
       <a href="privacy.html">개인정보 처리방침</a>
       <a href="mailto:pepsizeroisking@gmail.com">문의 메일</a>
     </div>
-    <p class="foot__note">출시 전 수요를 확인하기 위한 안내 페이지예요. 골프존, 카카오VX는 각 회사의 상표이며 이 서비스와 제휴 관계가 없어요.</p>
+    <p class="foot__note">출시 전 수요 확인용 페이지입니다. 골프존·카카오VX는 각 회사의 상표이며 이 서비스와 제휴 관계가 없습니다.</p>
   </div>
 </footer>
 
 <div class="mobar" id="mobar" hidden>
   <div class="mobar__in">
-    <span class="mobar__txt">출시되면 먼저 알려드릴게요</span>
+    <span class="mobar__txt">출시 전 · 결제 없음</span>
     <a class="btn btn--primary btn--sm" href="#apply">사전 신청</a>
   </div>
 </div>
