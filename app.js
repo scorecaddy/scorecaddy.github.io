@@ -10,15 +10,15 @@
 */
 const CONFIG = {
   mode: "googleForm",            // "googleForm" 이면 실제 전송, "local" 이면 전송 없이 안내만
-  formAction: "https://docs.google.com/forms/d/e/1FAIpQLSfziF8pbMxHyEig17pRoRuo8YjeM5UMaEKrtCCV8qD94UsaVw/formResponse",
-  formViewUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfziF8pbMxHyEig17pRoRuo8YjeM5UMaEKrtCCV8qD94UsaVw/viewform",
+  formAction: "https://docs.google.com/forms/d/e/1FAIpQLSci1NADBlYK1Dltlu_BM6ivqBlvUPsY_ckMsMDvt5pZCTrOhg/formResponse",
+  formViewUrl: "https://docs.google.com/forms/d/e/1FAIpQLSci1NADBlYK1Dltlu_BM6ivqBlvUPsY_ckMsMDvt5pZCTrOhg/viewform",
   entries: {
-    brand: "entry.77454105",
-    score: "entry.537971418",
-    curious: "entry.792840016",
-    price: "entry.768960728",
-    email: "entry.860037247",
-    consent: "entry.313793946",
+    brand: "entry.1612880983",
+    score: "entry.1696383193",
+    curious: "entry.1896977172",
+    price: "entry.460398537",
+    email: "entry.34650126",
+    consent: "entry.212339764",
   },
 };
 
