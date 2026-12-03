@@ -9,17 +9,16 @@
    entries    : 문항별 entry ID (없는 항목은 null 로 두면 전송에서 빠집니다)
 */
 const CONFIG = {
-  mode: "mailto",           // "googleForm" | "mailto" | "local"(개발용)
-  formAction: "",
-  formViewUrl: "",
-  mailto: "pepsizeroisking@gmail.com",
+  mode: "googleForm",            // "googleForm" 이면 실제 전송, "local" 이면 전송 없이 안내만
+  formAction: "https://docs.google.com/forms/d/e/1FAIpQLSfziF8pbMxHyEig17pRoRuo8YjeM5UMaEKrtCCV8qD94UsaVw/formResponse",
+  formViewUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfziF8pbMxHyEig17pRoRuo8YjeM5UMaEKrtCCV8qD94UsaVw/viewform",
   entries: {
-    brand: null,
-    score: null,
-    curious: null,
-    price: null,
-    email: null,
-    consent: null,
+    brand: "entry.77454105",
+    score: "entry.537971418",
+    curious: "entry.792840016",
+    price: "entry.768960728",
+    email: "entry.860037247",
+    consent: "entry.313793946",
   },
 };
 
