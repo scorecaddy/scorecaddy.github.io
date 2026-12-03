@@ -119,15 +119,15 @@ const CONFIG = {
       email: (emailInput.value || "").trim(),
     };
 
-    if (!data.brand) return { error: "주로 치는 곳을 하나 골라 주세요.", focus: 'input[name="brand"]' };
-    if (!data.score) return { error: "평균 타수를 하나 골라 주세요.", focus: 'input[name="score"]' };
+    if (!data.brand) return { error: "주로 치는 곳을 선택해 주세요.", focus: 'input[name="brand"]' };
+    if (!data.score) return { error: "평균 타수를 선택해 주세요.", focus: 'input[name="score"]' };
     if (!data.curious.length)
-      return { error: "가장 궁금한 분석을 하나 이상 골라 주세요.", focus: 'input[name="curious"]' };
-    if (!data.price) return { error: "출시되면 쓸 가격을 하나 골라 주세요.", focus: 'input[name="price"]' };
-    if (!data.email) return { error: "출시 알림을 받을 이메일을 적어 주세요.", focus: "#email" };
+      return { error: "궁금한 분석을 1개 이상 선택해 주세요.", focus: 'input[name="curious"]' };
+    if (!data.price) return { error: "희망 가격을 선택해 주세요.", focus: 'input[name="price"]' };
+    if (!data.email) return { error: "출시 알림 이메일을 입력해 주세요.", focus: "#email" };
     if (!EMAIL_RE.test(data.email))
-      return { error: "이메일 주소를 다시 확인해 주세요.", focus: "#email" };
-    if (!agree.checked) return { error: "출시 안내를 받는 데 동의해 주세요.", focus: "#agree" };
+      return { error: "이메일 형식이 올바르지 않습니다.", focus: "#email" };
+    if (!agree.checked) return { error: "출시 안내 수신에 동의해 주세요.", focus: "#agree" };
 
     return { data };
   }
@@ -192,13 +192,13 @@ const CONFIG = {
 
   function buildMailto(data) {
     const lines = [
-      "[스코어캐디] 출시 전 사전 신청",
+      "[스코어캐디] 사전 신청",
       "",
       "주로 치는 곳: " + data.brand,
       "평균 타수: " + data.score,
       "궁금한 분석: " + data.curious.join(", "),
       "희망 가격: " + data.price,
-      "알림 받을 이메일: " + data.email,
+      "출시 알림 이메일: " + data.email,
     ];
     return (
       "mailto:" + CONFIG.mailto +
@@ -208,12 +208,12 @@ const CONFIG = {
   }
 
   if (form) {
-    // 메일 발송 모드일 때는 보내기 전에 어떻게 되는지 먼저 알려 줍니다
+    // 메일 발송 모드 안내 (form__note 가 있을 때만)
     if (CONFIG.mode === "mailto") {
       const note = form.querySelector(".form__note");
       if (note) {
         note.textContent =
-          "신청하면 메일 앱에 내용이 채워져요. 보내기를 누르면 접수되고, 결제는 없어요.";
+          "신청 시 메일 앱에 내용이 채워집니다. 보내기를 누르면 접수되며, 결제는 없습니다.";
       }
     }
 
@@ -235,7 +235,7 @@ const CONFIG = {
       }
 
       submitBtn.disabled = true;
-      submitBtn.textContent = "보내는 중…";
+      submitBtn.textContent = "전송 중…";
 
       try {
         if (CONFIG.mode === "googleForm" && CONFIG.formAction) {
@@ -246,10 +246,10 @@ const CONFIG = {
           window.location.href = link;
           setTimeout(
             () => finish(result.data, {
-              title: "메일만 보내면 끝나요",
-              sub: "지금 열린 메일에서 보내기를 눌러 주세요.",
+              title: "메일 전송 대기",
+              sub: "열린 메일에서 보내기를 누르면 접수됩니다.",
               note:
-                '메일 앱이 안 열리면 <a href="' + link + '">여기를 눌러 주세요</a>.',
+                '메일 앱이 열리지 않으면 <a href="' + link + '">이 링크</a>를 사용하세요.',
             }),
             600
           );
@@ -259,8 +259,8 @@ const CONFIG = {
         }
       } catch (e) {
         submitBtn.disabled = false;
-        submitBtn.textContent = "신청하기";
-        showError("전송에 실패했어요. 잠시 뒤 다시 시도해 주세요.");
+        submitBtn.textContent = "사전 신청";
+        showError("전송에 실패했습니다. 잠시 후 다시 시도해 주세요.");
       }
     });
 
@@ -272,7 +272,7 @@ const CONFIG = {
       done.hidden = true;
       form.hidden = false;
       submitBtn.disabled = false;
-      submitBtn.textContent = "신청하기";
+      submitBtn.textContent = "사전 신청";
       form.querySelector('input[name="brand"]').focus({ preventScroll: true });
     });
   }})();
