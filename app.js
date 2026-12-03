@@ -209,6 +209,15 @@ const CONFIG = {
   }
 
   if (form) {
+    // 메일 발송 모드일 때는 보내기 전에 어떻게 되는지 먼저 알려 줍니다
+    if (CONFIG.mode === "mailto") {
+      const note = form.querySelector(".form__note");
+      if (note) {
+        note.textContent =
+          "신청하면 메일 앱에 내용이 채워져요. 보내기를 누르면 접수되고, 결제는 없어요.";
+      }
+    }
+
     form.addEventListener("submit", (ev) => {
       ev.preventDefault();
       clearError();
